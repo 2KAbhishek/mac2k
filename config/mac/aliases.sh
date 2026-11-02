@@ -14,9 +14,10 @@ alias bru="brew upgrade"
 
 alias ip="ipconfig getifaddr en0"
 alias macdis="displayplacer 'id:1 enablded:false'"
-alias open="open_command"
 
 alias next="nowplaying-cli next"
 alias play="nowplaying-cli togglePlayPause"
 alias prev="nowplaying-cli previous"
 alias qutc='"$EDITOR" ~/.qutebrowser/config.py'
+
+unalias open
